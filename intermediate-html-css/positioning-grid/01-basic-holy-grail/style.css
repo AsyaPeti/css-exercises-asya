@@ -6,7 +6,8 @@ html {
 
 .container {
   display: grid;
-  grid-template: repeat(7, 120px) / repeat(4, 300px);
+  grid-template: repeat(7, 110px) / repeat(4, 290px);
+  gap: 15px;
   text-align: center;
   height: 100%;
   padding: 16px;
