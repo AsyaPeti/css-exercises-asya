@@ -23,22 +23,27 @@ html {
 }
 
 .header {
+  grid-area: 1 / 1 / span 1 / span 4;
   background-color: #006157;
 }
 
 .sidebar {
+  grid-area: 2 / 1 / span 5 / span 1;
   background-color: #005B94;
 }
 
 .nav {
+  grid-area: 2 / 2 / span 1 / span 3;
   background-color: #642cde;
 }
 
 .article {
+  grid-area: 3 / 2 / span 4 / span 3;
   background-color: #7E1DC3;
 }
 
 .footer {
+  grid-area: 7 / 1 / span 1 / span 4;
   background-color: #393f4d;
 }
 
