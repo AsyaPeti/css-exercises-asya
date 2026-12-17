@@ -8,9 +8,9 @@
 
   display: grid;
   grid-template-columns: 1fr 4fr;
-  grid-template-rows: 2fr 1fr 8fr 1fr;
-  gap: 4px;
-  height: 100vh;
+  grid-template-rows: auto auto 1fr auto;
+  gap: 5px;
+  min-height: 100vh;
 }
 
 .container div {
@@ -27,13 +27,10 @@
   grid-column: span 2;
   display: grid;
   grid-template-columns: 1fr 2fr;
+  align-items: center;
 
   & .logo {
     justify-self: start;
-  }
-
-  & .menu {
-    align-self: center;
   }
 }
 
@@ -51,7 +48,7 @@
 
   grid-row: span 2;
   display: grid;
-  gap: 60px;
+  gap: 50px;
 
   & > div {
     display: grid;
@@ -77,6 +74,9 @@
 
 .nav {
   background-color: #C50208;
+
+  display: grid;
+  align-items: center;
 }
 
 .nav ul li {
@@ -85,6 +85,11 @@
 
 .article {
   background-color: #bccbde;
+
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(225px, 1fr));
+  grid-auto-rows: minmax(100px, 250px);
+  gap: 15px;
 }
 
 .article p {
@@ -98,6 +103,10 @@
   background-color: #FFFFFF;
   color: black;
   text-align: center;
+
+  display: grid;
+  gap: 15px;
+  align-content: start;
 }
 
 .card p {
